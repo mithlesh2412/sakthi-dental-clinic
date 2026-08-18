@@ -1,16 +1,65 @@
-# React + Vite
+# 🦷 Sakthi Dental Clinic
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive dental clinic website built with **React, Vite, and Tailwind CSS**. The website provides visitors with information about the clinic, treatments, doctors, testimonials, and appointment booking.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Coming soon...
 
-## React Compiler
+## 📌 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🏠 Modern and responsive homepage
+- 🧭 Responsive navigation bar
+- 📱 Mobile-friendly hamburger menu
+- 🦷 Dental treatments section
+- 👨‍⚕️ Doctor information section
+- ⭐ Patient testimonials
+- 📅 Appointment/contact form
+- 📞 Contact information
+- 🔗 Smooth scrolling navigation
+- 📱 Fully responsive design
+- ✨ Interactive hover effects
+- 🚀 Production-ready Vite build
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React.js** – Frontend library
+- **Vite** – Development and build tool
+- **Tailwind CSS** – Styling and responsive design
+- **Lucide React** – Icons
+- **JavaScript (ES6+)** – Application logic
+
+## 📂 Project Structure
+
+```text
+sakthi-dental-clinic/
+├── public/
+│
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Hero.jsx
+│   │   ├── TrustBanner.jsx
+│   │   ├── WhyChooseUs.jsx
+│   │   ├── Treatments.jsx
+│   │   ├── DoctorPreview.jsx
+│   │   ├── Testimonials.jsx
+│   │   ├── CTA.jsx
+│   │   ├── ContactForm.jsx
+│   │   └── Footer.jsx
+│   │
+│   ├── data/
+│   │   ├── doctors.js
+│   │   ├── testimonials.js
+│   │   └── treatments.js
+│   │
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
